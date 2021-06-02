@@ -1,4 +1,4 @@
-Welcome to the Crypto-Tracker wiki!
+# Welcome to the Crypto-Tracker wiki!
 
 Use Case Diagram (last updated on May 23, 2021):
 ![Use case diagram](https://github.com/Hadiasemi/Crypto-Tracker/blob/feature/main_readme/docs/use-case-diagram.png?raw=true)
